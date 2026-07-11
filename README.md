@@ -51,36 +51,6 @@ flutter build ios --release
 
 ---
 
-## 📁 Project Structure
-
-```
-lib/
-├── main.dart                    # App entry point
-├── theme/
-│   └── app_theme.dart           # Colors, gradients, card styles
-├── models/
-│   ├── player.dart              # Player data model
-│   └── game_state.dart          # Full game logic (lines, boxes, turns)
-├── widgets/
-│   └── game_board_painter.dart  # CustomPainter for the game grid
-└── screens/
-    ├── setup_screen.dart        # 3-step setup wizard
-    ├── game_screen.dart         # Main gameplay screen
-    └── scoreboard_screen.dart   # End game results + confetti
-```
-
----
-
-## 🎨 Dependencies
-
-| Package | Purpose |
-|---|---|
-| `google_fonts` | Poppins typeface |
-| `animated_text_kit` | (available for future animations) |
-| `confetti` | Winner celebration effect |
-
----
-
 ## 🎯 How to Play
 
 1. **Setup**: Choose number of players (2–7), set names & colors, pick grid size
